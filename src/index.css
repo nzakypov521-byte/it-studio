@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --text-caption: 0.8125rem;
+  --text-section-mobile: 1.75rem;
+  --text-hero-mobile: 2.125rem;
+  --radius-card: 0.625rem;
+  --radius-photo: 1.875rem;
+  --shadow-panel: 0 0 0.625rem #6f6f6f40;
+  --font-sans: 'Montserrat', Arial, sans-serif;
+  --color-accent: #4985ff;
+  --color-muted: #999999;
+  --color-section: #f6f6f8;
+}
+
+body {
+  @apply font-sans text-[#323232];
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-289.5 px-6;
+  }
+
+  .button-blue {
+    @apply inline-flex min-h-11.25 w-50 max-w-full items-center justify-center rounded-full bg-accent px-5 text-center text-base font-medium text-white shadow-panel;
+  }
+
+  .section-title {
+    @apply text-section-mobile leading-[1.45] font-bold md:text-4xl md:leading-[1.47];
+  }
+}
